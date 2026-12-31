@@ -5,6 +5,8 @@ Orange Tsai's public presentation slides. You can find me at:
 * Twitter: [@orange_8361](https://twitter.com/orange_8361)
 
 # 2026
+* [In Origin We Trust: Breaking Chromium from Its Privileged Side](data/2026-In-Origin-We-Trust-Breaking-Chromium-from-Its-Privileged-Side.pdf)
+    * CODE BLUE
 * [The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!](data/2026-The-Last-Proof-of-Human-Craft-en.pdf)
     * Hexacon
 * [↖乂古法挖洞乂↘ ~\~ 純邏輯 Microsoft Edge 零點擊沙箱逃逸鏈 ~\~](data/2026-The-Last-Proof-of-Human-Craft-cht.pdf)
